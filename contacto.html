@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contacta con Estampados València para pedir presupuesto sin compromiso.">
+    <title>Contacto | Estampados València</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header>
+        <div class="contenedor header-contenido">
+            <a href="index.html" class="logo">Estampados València</a>
+            <nav aria-label="Menú principal">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="nosotros.html">Sobre nosotros</a></li>
+                    <li><a href="trabajos.html">Trabajos</a></li>
+                    <li><a href="contacto.html" class="activo">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contenedor">
+        <h1>Solicita Información o Presupuesto</h1>
+        <p class="subtitulo">Rellena el siguiente formulario indicando la cantidad aproximada de prendas y te responderemos en menos de 24 horas.</p>
+
+        <form id="formulario-contacto" class="formulario">
+            <div class="campo">
+                <label for="nombre">Nombre completo *</label>
+                <input type="text" id="nombre" name="nombre" required placeholder="Ej. Laura García">
+            </div>
+
+            <div class="campo">
+                <label for="email">Correo electrónico *</label>
+                <input type="email" id="email" name="email" required placeholder="laura@ejemplo.com">
+            </div>
+
+            <div class="campo">
+                <label for="telefono">Teléfono de contacto</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="600 00 00 00">
+            </div>
+
+            <div class="campo">
+                <label for="servicio">Tipo de impresión</label>
+                <select id="servicio" name="servicio">
+                    <option value="serigrafia">Serigrafía (grandes tiradas)</option>
+                    <option value="dtg">Impresión Digital DTG (a todo color)</option>
+                    <option value="vinilo">Vinilo Textil (ropa laboral / dorsales)</option>
+                    <option value="asesoramiento">No lo sé, necesito asesoramiento</option>
+                </select>
+            </div>
+
+            <div class="campo">
+                <label for="mensaje">Detalles de tu pedido *</label>
+                <textarea id="mensaje" name="mensaje" rows="5" required placeholder="Indica cantidad de camisetas, colores y fecha aproximada..."></textarea>
+            </div>
+
+            <button type="submit" class="boton">Enviar consulta</button>
+            <p id="mensaje-confirmacion" class="oculto" role="status"></p>
+        </form>
+    </main>
+
+    <footer>
+        <div class="contenedor">
+            <p>&copy; 2026 Estampados València - Todos los derechos reservados.</p>
+            <p>Polígono Industrial Vara de Quart, València | Tel: 960 00 00 00</p>
+        </div>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+</body>
+</html>
